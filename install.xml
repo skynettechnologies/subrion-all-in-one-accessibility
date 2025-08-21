@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<module type="plugin" name="allinoneaccessibility">
+    <title>All in One Accessibility</title>
+    <summary>Quick Web Accessibility Implementation with All In One Accessibility!</summary>
+    <author>Rajesh Bhimani</author>
+    <contributor>Skynet Technologies USA LLC</contributor>
+    <version>1.0.0</version>
+    <date>2025-03-24</date>
+    <compatibility>4.2</compatibility>
+
+    <configgroup name="allinoneaccessibility">All in One Accessibility</configgroup>
+    <hooks>
+        <hook name="smartyAdminAfterHeadSection" type="smarty">
+            <![CDATA[
+                {debug}
+                {ia_print_css files="_IA_URL_modules/allinoneaccessibility/templates/admin/css/style"}
+                {ia_print_css files="_IA_URL_modules/allinoneaccessibility/templates/admin/css/bootstrap.min"}
+                {ia_print_js files="_IA_URL_modules/allinoneaccessibility/templates/admin/js/new-script"}
+            ]]>
+        </hook>
+        <hook name="smartyFrontAfterHeadSection" type="smarty">
+            <![CDATA[
+                {ia_print_js files="_IA_URL_modules/allinoneaccessibility/js/frontend/script"}
+            ]]>
+        </hook>
+    </hooks>
+</module>
